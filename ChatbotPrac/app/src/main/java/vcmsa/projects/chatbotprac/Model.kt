@@ -1,6 +1,7 @@
 package vcmsa.projects.chatbotprac
 
-data class Model(
-    val message: String,
-    val sender: String
+data class Message(
+    val text: String,
+    val isUser: Boolean,
+    val options: List<String>? = null // Optional quick replies
 )
